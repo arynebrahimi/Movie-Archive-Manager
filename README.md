@@ -239,24 +239,3 @@ This product uses the TMDB API for movie metadata and poster information. It is 
 ## License
 
 No open-source license has been selected for this repository yet. Add a license file if you want to grant others explicit permission to use, modify, and redistribute the project.
-
-## Publish this project to GitHub
-
-1. Create a new, empty repository on GitHub. Do not add a second README or `.gitignore` during repository creation.
-2. Extract this project package into a local folder.
-3. Open a terminal in that folder and run:
-
-   ```bash
-   git init
-   git add .
-   git status
-   git commit -m "Initial release: Movie Archive Manager 2.2.0"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-   git push -u origin main
-   ```
-
-4. Replace the example remote URL with your repository URL. Before committing, review `git status` and confirm that `tmdb_token.txt`, `settings.json`, `.venv`, and personal movie-library data are not included.
-5. GitHub Actions will run the automated tests on Windows for the configured Python versions after you push.
-
-You can also use GitHub Desktop: choose **Add an Existing Repository**, select the extracted project folder, commit the files, then publish/push the repository.
