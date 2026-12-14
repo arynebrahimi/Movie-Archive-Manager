@@ -1,0 +1,13 @@
+Movie Archive Manager
+Version: 2.2.0
+
+- Generic first-run setup; no personal drive path is hard-coded.
+- One physical movie folder under LibraryRoot/Movies.
+- Directory junction indexes under Directors, Actors, Collections and Genres.
+- TMDB metadata and credits; first 10 billed cast members are indexed.
+- Manual category metadata editor for movies missing from TMDB.
+- JSON metadata cache and per-run CSV reports.
+- Strict title + exact-year matching retained.
+- Poster retrieval/import, poster.jpg, poster.ico and desktop.ini support retained.
+- Windows launcher creates an isolated .venv and installs requirements.
+- AI-assisted development disclosure is included in the README.
