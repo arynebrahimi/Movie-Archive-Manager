@@ -241,27 +241,3 @@ python -m unittest -v test_archive_manager
 ## مجوز استفاده (License)
 
 برای این مخزن هنوز مجوز متن‌باز انتخاب نشده است. اگر می‌خواهی دیگران اجازه صریح استفاده، تغییر و بازنشر پروژه را داشته باشند، باید یک فایل مجوز مناسب به مخزن اضافه کنی.
-
-## انتشار پروژه در GitHub
-
-۱. در GitHub یک مخزن جدید و خالی بساز. هنگام ساخت مخزن، README یا `.gitignore` دیگری به‌صورت خودکار اضافه نکن.
-
-۲. فایل ZIP پروژه را در یک پوشه روی کامپیوتر Extract کن.
-
-۳. در همان پوشه Terminal یا Command Prompt را باز کن و دستورات زیر را اجرا کن:
-
-```bash
-git init
-git add .
-git status
-git commit -m "Initial release: Movie Archive Manager 2.2.0"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
-
-۴. آدرس نمونه را با آدرس مخزن خودت جایگزین کن. قبل از Commit، خروجی `git status` را بررسی کن و مطمئن شو `tmdb_token.txt`، `settings.json`، پوشه `.venv` و اطلاعات شخصی آرشیو فیلم‌ها وارد مخزن نشده‌اند.
-
-۵. بعد از Push، GitHub Actions تست‌های خودکار را روی ویندوز و نسخه‌های تعریف‌شده Python اجرا می‌کند.
-
-اگر با محیط گرافیکی راحت‌تری، می‌توانی از GitHub Desktop استفاده کنی: گزینه **Add an Existing Repository** را انتخاب کن، پوشه Extractشده را معرفی کن، فایل‌ها را Commit کن و سپس مخزن را Publish یا Push کن.
